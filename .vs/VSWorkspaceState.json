@@ -1,10 +1,6 @@
 {
   "ExpandedNodes": [
     "",
-    "\\student-management-frontend",
-    "\\student-management-frontend\\src",
-    "\\student-management-frontend\\src\\components",
-    "\\student-management-frontend\\src\\services",
     "\\StudentManagementSystem.API",
     "\\StudentManagementSystem.API\\Controllers",
     "\\StudentManagementSystem.API\\Properties",
